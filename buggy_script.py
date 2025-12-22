@@ -11,7 +11,7 @@ def add_item_to_cart(item, cart=[]):
     return cart
 
 class User:
-    # 3. 拼写错误：初始化方法写成了 _init_ 而不是 __init__
+    # 3. 拼写错误：初始化方法写成了 _init_ 而不是 __init__23
     def _init_(self, name, age):
         self.name = name
         self.age = age
@@ -45,4 +45,5 @@ def main():
 
 # 9. 拼写错误：name 变量拼写错误
 if __name__ == "__main__":
+
     mian()
